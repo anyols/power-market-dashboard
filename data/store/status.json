@@ -1,7 +1,7 @@
 {
   "crude/cot_wti": {
-    "last_attempt_utc": "2026-12-13T19:53:03Z",
-    "last_success_utc": "2026-12-13T19:53:03Z",
+    "last_attempt_utc": "2026-12-14T22:26:39Z",
+    "last_success_utc": "2026-12-14T22:26:39Z",
     "latest_observation": "2026-12-08",
     "message": "",
     "ok": true,
@@ -9,8 +9,8 @@
     "source": "CFTC Disaggregated COT"
   },
   "crude/eia_daily": {
-    "last_attempt_utc": "2026-12-13T19:52:54Z",
-    "last_success_utc": "2026-12-13T19:52:54Z",
+    "last_attempt_utc": "2026-12-14T22:26:30Z",
+    "last_success_utc": "2026-12-14T22:26:30Z",
     "latest_observation": "2026-12-08",
     "message": "",
     "ok": true,
@@ -18,8 +18,8 @@
     "source": "EIA API v2"
   },
   "crude/eia_weekly": {
-    "last_attempt_utc": "2026-12-13T19:53:02Z",
-    "last_success_utc": "2026-12-13T19:53:02Z",
+    "last_attempt_utc": "2026-12-14T22:26:38Z",
+    "last_success_utc": "2026-12-14T22:26:38Z",
     "latest_observation": "2026-12-04",
     "message": "",
     "ok": true,
